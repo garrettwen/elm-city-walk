@@ -1,0 +1,156 @@
+榆城漫步 · 出处、许可与真实程度说明
+
+
+一、这是什么
+
+一个用公开数据重建的耶鲁大学主校区，可以走、可以骑、可以进楼。个人爱好者作品，与耶鲁大学、纽黑文市均无隶属、合作或授权关系。校名、楼名只用来说明地点；没有使用校徽、商标字体或官方图标。
+
+请不要拿它当真实导航。门开在哪里、能不能进、几点开放，都以现场和学校公布的信息为准。
+
+
+二、覆盖到哪里
+
+范围是东西约 1.8 公里、南北约 2.5 公里的一整片：南到教堂街艺术区以南，北到神学院，西到佩恩·惠特尼体育馆和百老汇一带，东到管理学院和奥兰治街一带。里面有约 3,400 栋建筑、13,800 棵树，131 处写了介绍的地点，73 个楼宇代码可以搜索。老校区、交叉校园、休伊特广场、十四所住宿学院、希尔豪斯大道、科学山、神学院和纽黑文绿地都在内。
+
+不包括：医学院校区、西校区、耶鲁碗和其他体育场地、住宿学院与教学楼的内部（下面列出的几处除外）。范围以外的远景只有真实的地形起伏，房屋和树是示意。
+
+能进的室内有六处：拜内克古籍善本图书馆、斯特林图书馆中殿、施瓦茨曼中心的公共食堂与纪念圆厅、大学美术馆路易斯·康楼、英格尔斯冰球馆、哈克尼斯塔塔顶。
+
+
+三、哪些来自真实数据
+
+地面起伏　　　　2023 年航空激光雷达，两米一格
+建筑位置和轮廓　OpenStreetMap，并与纽黑文市公开的 2023 年建筑轮廓对照
+建筑高度和屋顶　同一份激光雷达逐栋计算。哈克尼斯塔等几座高塔在原始点云里被误标成植被，已经逐座找回并修正
+树的位置和高矮　激光雷达识别
+街道、步道、台阶、路灯、长椅、站牌、店名　OpenStreetMap
+路面和草地的边界　康涅狄格州不透水面数据
+太阳的位置　　　按纽黑文的经纬度和 10 月 25 日计算
+楼宇代码　　　　耶鲁大学公开的楼宇代码表
+
+
+四、哪些是近似
+
+窗、门、线脚和石材颜色：按每栋楼的年代与风格由程序生成，参照公开照片调整，不是测绘。重点建筑单独做过，其余建筑只保证体量和大致风格。
+室内：按公开照片、公开平面介绍和激光雷达量到的屋面高度重建，尺寸是估计值，家具陈设是示意。
+树种和秋色、停放的车、店铺门面的样子：推测。
+店名来自 OpenStreetMap，可能已经换了。
+部分室外雕塑的朝向和准确位置：近似。
+
+
+五、哪些是虚构
+
+行人、车流、接驳车的线路和站点安排。
+哈克尼斯塔可以随时自己登顶，塔顶的八口练习钟和方位牌也是为玩法加的。现实中塔顶的钟琴由学生钟琴手演奏，参观要跟导览。
+住宿学院的门洞全部敞开，现实中需要刷卡。
+美术馆里的画和器物、图书馆展柜里的书页、壁画、纪念墙上的刻痕，都是自绘的示意图形，不是真实藏品，也没有真实姓名。
+广场上的现代雕塑只做了抽象占位，没有复制原作；人物铜像用通用人体模型摆成类似姿势，不是肖像。
+公墓里的墓碑是示意，没有真实姓名。
+没有收录教室位置。输入“LC 101”这样的编号，只会识别到楼，不会带到某一间教室。
+
+
+六、来源和许可
+
+地图数据　　© OpenStreetMap 贡献者，ODbL 1.0　https://www.openstreetmap.org/copyright
+激光雷达　　2023 Connecticut statewide lidar，State of Connecticut / CT GIS Office，经 NOAA 发布，公开数据　https://coast.noaa.gov/dataviewer/
+不透水面、正射影像　State of Connecticut / CT GIS Office，公开数据　https://geodata.ct.gov/
+建筑轮廓对照　City of New Haven GIS　https://gis.newhavenct.gov/
+远处地形　　USGS 3DEP、NASA SRTM，公有领域，经 Tilezen Terrain Tiles 切片　https://registry.opendata.aws/terrain-tiles/
+人物　　　　Microsoft Rocketbox Avatar Library，MIT　https://github.com/microsoft/Microsoft-Rocketbox
+材质　　　　Poly Haven，CC0　https://polyhaven.com/license
+渲染库　　　three.js，MIT　https://threejs.org
+声音　　　　全部由程序实时合成，没有录音，没有乐曲
+
+外观参考：维基共享资源和耶鲁大学公开网页上的照片，只用来对照，没有放进作品。
+玩法方向参考了 EVAN 的宾大校园作品，没有使用它的源码、模型、素材或界面。
+
+文字介绍的主要核对来源：
+https://catalog.yale.edu/ycps/building-abbreviations/
+https://en.wikipedia.org/wiki/Harkness_Tower
+https://en.wikipedia.org/wiki/Yale_Memorial_Carillon
+https://news.yale.edu/2024/12/04/75-years-yale-students-have-played-bells-harkness
+https://www.yalealumnimagazine.com/blog_posts/2354-branford-in-bloom
+
+
+七、再次分发时
+
+可以把“榆城漫步.html”连同这两份说明一起转给别人。请保留署名和许可说明；其中由 OpenStreetMap 派生的数据，别人也可以按 ODbL 继续使用。许可全文同时写在 HTML 文件开头，以及作品里的“出处与许可”页。
+
+
+————————————————————————
+许可全文
+
+一、three.js 0.188（渲染库，MIT 许可）
+https://threejs.org
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+二、Microsoft Rocketbox Avatar Library（人物模型、贴图与部分动作，MIT 许可）
+https://github.com/microsoft/Microsoft-Rocketbox
+本作对模型做了减面、重新打包与动作采样。
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+三、OpenStreetMap 地图数据（ODbL 1.0）
+© OpenStreetMap contributors
+Contains information from OpenStreetMap, which is made available here under the Open Database License (ODbL).
+许可说明：https://www.openstreetmap.org/copyright
+许可全文：https://opendatacommons.org/licenses/odbl/1-0/
+本作从中取用建筑轮廓与名称、道路、步道、台阶、树木、路灯、长椅、站牌、店铺等，并与激光雷达等数据合并加工。由此派生的数据库同样依 ODbL 1.0 提供：它就是本页面内嵌的 world.bin.gz，处理脚本随工程源码保存。再次分发时请保留以上署名与许可说明。
+
+
+四、Poly Haven 材质（CC0 1.0，公有领域贡献）
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+用到的材质：asphalt_04, bark_willow_02, cliff_side, concrete_floor_worn_001, concrete_wall_008, gravel_floor, grey_plaster_02, hacked_concrete, herringbone_parquet, leafy_grass, leaves_forest_ground, oak_veneer_01, oak_wood_planks, rock_embedded_concrete_wall, rock_face_03, rough_concrete, sandstone_cracks, white_plaster_02, white_stucco_02, winter_leaves, worn_rock_natural_01
+均已缩小、调色并重新编码。
+
+
+五、政府公开数据
+· 2023 Connecticut statewide lidar，State of Connecticut / CT GIS Office，经 NOAA Office for Coastal Management 发布，公开数据
+· Connecticut Impervious Surface 2023、2023 正射影像，State of Connecticut / CT GIS Office，公开数据
+· Building_Footprints_2023，City of New Haven GIS，仅用于核对轮廓
+· 远处地形：USGS 3DEP 与 NASA SRTM，公有领域，经 Tilezen / Mapzen Terrain Tiles 切片
+以上机构不为本作背书，也不对加工后的结果负责。
