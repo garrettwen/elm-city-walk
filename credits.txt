@@ -10,9 +10,9 @@
 
 二、覆盖到哪里
 
-范围是东西约 1.8 公里、南北约 2.5 公里的一整片：南到教堂街艺术区以南，北到神学院，西到佩恩·惠特尼体育馆和百老汇一带，东到管理学院和奥兰治街一带。里面有约 3,400 栋建筑、13,800 棵树，131 处写了介绍的地点，73 个楼宇代码可以搜索。老校区、交叉校园、休伊特广场、十四所住宿学院、希尔豪斯大道、科学山、神学院和纽黑文绿地都在内。
+范围是东西约 1.8 公里、南北约 2.5 公里的一整片：南到教堂街艺术区和医学院北缘，北到神学院，西到佩恩·惠特尼体育馆和百老汇一带，东到管理学院、奥杜邦街和奥兰治街一带。里面有约 3,400 栋建筑、13,800 棵树。目录里有 362 处楼与景点、371 家店铺，73 个楼宇代码可以搜索。老校区、交叉校园、休伊特广场、十四所住宿学院、希尔豪斯大道、科学山、神学院和纽黑文绿地都在内。
 
-不包括：医学院校区、西校区、耶鲁碗和其他体育场地、住宿学院与教学楼的内部（下面列出的几处除外）。范围以外的远景只有真实的地形起伏，房屋和树是示意。
+还没有做的：医学院校区主体（只有北缘几栋）、耶鲁碗和其他体育场地、西校区。住宿学院与教学楼的内部也没有做，下面列出的几处除外。范围以外的远景只有真实的地形起伏，房屋和树是示意。
 
 能进的室内有六处：拜内克古籍善本图书馆、斯特林图书馆中殿、施瓦茨曼中心的公共食堂与纪念圆厅、大学美术馆路易斯·康楼、英格尔斯冰球馆、哈克尼斯塔塔顶。
 
@@ -32,6 +32,9 @@
 四、哪些是近似
 
 窗、门、线脚和石材颜色：按每栋楼的年代与风格由程序生成，参照公开照片调整，不是测绘。重点建筑单独做过，其余建筑只保证体量和大致风格。
+十四所住宿学院：门楼、连廊、塔楼、庭院和陈设都对照公开照片逐院做过，数量、位置和尺寸仍是近似。伯克利学院南北两半之间的地下通道没有做。
+目录里没有中文介绍的楼：名称直接取自 OpenStreetMap，外观按体量与通用样式生成。
+医学院北缘的空权车库：现实中 York 街从它下面穿过，这里只做成实心体块，带路会绕开。
 室内：按公开照片、公开平面介绍和激光雷达量到的屋面高度重建，尺寸是估计值，家具陈设是示意。
 树种和秋色、停放的车、店铺门面的样子：推测。
 店名来自 OpenStreetMap，可能已经换了。
@@ -42,9 +45,11 @@
 
 行人、车流、接驳车的线路和站点安排。
 哈克尼斯塔可以随时自己登顶，塔顶的八口练习钟和方位牌也是为玩法加的。现实中塔顶的钟琴由学生钟琴手演奏，参观要跟导览。
-住宿学院的门洞全部敞开，现实中需要刷卡。
+住宿学院的门洞全部敞开，院子随便走。现实中学院要刷卡，不对公众开放。
+学院门口的盾形牌、旗帜、颜色和指示牌是自绘的辨识标记，不是官方院徽或标准色。
+庭院里的槌球、飞盘、吊床等摆放位置是为玩法安排的。
 美术馆里的画和器物、图书馆展柜里的书页、壁画、纪念墙上的刻痕，都是自绘的示意图形，不是真实藏品，也没有真实姓名。
-广场上的现代雕塑只做了抽象占位，没有复制原作；人物铜像用通用人体模型摆成类似姿势，不是肖像。
+广场和庭院里的现代雕塑只做了抽象占位，没有复制原作；人物铜像用通用人体模型摆成类似姿势，不是肖像。
 公墓里的墓碑是示意，没有真实姓名。
 没有收录教室位置。输入“LC 101”这样的编号，只会识别到楼，不会带到某一间教室。
 
@@ -58,7 +63,7 @@
 远处地形　　USGS 3DEP、NASA SRTM，公有领域，经 Tilezen Terrain Tiles 切片　https://registry.opendata.aws/terrain-tiles/
 人物　　　　Microsoft Rocketbox Avatar Library，MIT　https://github.com/microsoft/Microsoft-Rocketbox
 材质　　　　Poly Haven，CC0　https://polyhaven.com/license
-渲染库　　　three.js，MIT　https://threejs.org
+渲染库　　　three.js，MIT　https://threejs.org（内含 mapbox/earcut，ISC）
 声音　　　　全部由程序实时合成，没有录音，没有乐曲
 
 外观参考：维基共享资源和耶鲁大学公开网页上的照片，只用来对照，没有放进作品。
@@ -70,6 +75,13 @@ https://en.wikipedia.org/wiki/Harkness_Tower
 https://en.wikipedia.org/wiki/Yale_Memorial_Carillon
 https://news.yale.edu/2024/12/04/75-years-yale-students-have-played-bells-harkness
 https://www.yalealumnimagazine.com/blog_posts/2354-branford-in-bloom
+https://en.wikipedia.org/wiki/Memorial_Quadrangle
+https://saybrook.yale.edu/about-saybrook/courtyards
+https://trumbull.yalecollege.yale.edu/about
+https://en.wikipedia.org/wiki/Pauli_Murray_College
+https://news.yale.edu/2017/08/17/inside-pauli-murray-and-benjamin-franklin-colleges
+https://sah-archipedia.org/node/83396
+https://sah-archipedia.org/node/83402
 
 
 七、再次分发时
@@ -131,6 +143,24 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+附、earcut（多边形三角化，随 three.js 一同分发，版本 3.0.2）
+https://github.com/mapbox/earcut
+ISC License
+Copyright (c) 2024, Mapbox
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
 
 
 三、OpenStreetMap 地图数据（ODbL 1.0）
