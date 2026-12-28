@@ -184,3 +184,5 @@ https://creativecommons.org/publicdomain/zero/1.0/
 · Building_Footprints_2023，City of New Haven GIS，仅用于核对轮廓
 · 远处地形：USGS 3DEP 与 NASA SRTM，公有领域，经 Tilezen / Mapzen Terrain Tiles 切片
 以上机构不为本作背书，也不对加工后的结果负责。
+
+2.2 变更说明：上述 v2 范围外另有三处可探索的示意室内。Kline Tower 高层和商学院中庭为游戏想象，非建筑测绘；31 Lincoln Street 书房完全虚构，不展示真实住宅布局或人员。地址校对 City of New Haven GIS 地址图层。
