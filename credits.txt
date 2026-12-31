@@ -1,32 +1,38 @@
-榆城漫步 · 出处、许可与真实程度说明
+榆城漫步 · 出处、许可与真实程度说明（第三版）
 
 
 一、这是什么
 
-一个用公开数据重建的耶鲁大学主校区，可以走、可以骑、可以进楼。个人爱好者作品，与耶鲁大学、纽黑文市均无隶属、合作或授权关系。校名、楼名只用来说明地点；没有使用校徽、商标字体或官方图标。
+一个用公开数据重建的耶鲁大学校园，可以走、可以骑、可以进楼。个人爱好者作品，与耶鲁大学、纽黑文市均无隶属、合作或授权关系。校名、楼名只用来说明地点；没有使用校徽、商标字体或官方图标。
 
 请不要拿它当真实导航。门开在哪里、能不能进、几点开放，都以现场和学校公布的信息为准。
 
 
 二、覆盖到哪里
 
-范围是东西约 1.8 公里、南北约 2.5 公里的一整片：南到教堂街艺术区和医学院北缘，北到神学院，西到佩恩·惠特尼体育馆和百老汇一带，东到管理学院、奥杜邦街和奥兰治街一带。里面有约 3,400 栋建筑、13,800 棵树。目录里有 362 处楼与景点、371 家店铺，73 个楼宇代码可以搜索。老校区、交叉校园、休伊特广场、十四所住宿学院、希尔豪斯大道、科学山、神学院和纽黑文绿地都在内。
+三片校区，坐标都按真实位置：
+主校区与医学院　　北到神学院，南到联合车站，西到佩恩·惠特尼体育馆和百老汇一带，东到管理学院、奥杜邦街和奥兰治街。约 4,000 栋建筑、16,000 棵树
+体育区　　　　　　主校区以西约 2.8 公里：耶鲁碗、肯尼中心、棒球、田径、曲棍球、网球等场地与场馆，连同周围街区约 630 栋建筑
+西校区　　　　　　主校区西南约 8.6 公里，西黑文与奥兰治交界处的整片园区，约 210 栋建筑
+三片之间的城区没有做，用接驳车切换。范围以外的远景只有真实的地形起伏，房屋和树是示意。
 
-还没有做的：医学院校区主体（只有北缘几栋）、耶鲁碗和其他体育场地、西校区。住宿学院与教学楼的内部也没有做，下面列出的几处除外。范围以外的远景只有真实的地形起伏，房屋和树是示意。
-
-能进的室内有六处：拜内克古籍善本图书馆、斯特林图书馆中殿、施瓦茨曼中心的公共食堂与纪念圆厅、大学美术馆路易斯·康楼、英格尔斯冰球馆、哈克尼斯塔塔顶。
+能进的楼：三片一共 4,844 栋，除了 12 处本来没有室内的（露天棚子、天桥、公墓大门），每一栋都有能推开的门和能走的室内。其中：
+照公开资料单独做的　　克莱恩塔（下沉层到 14 层，加上玻璃前厅、楼下大厅、马什讲堂、马克斯图书馆）、管理学院埃文斯楼、拜内克古籍善本图书馆、斯特林图书馆中殿、施瓦茨曼中心的公共食堂与纪念圆厅、大学美术馆路易斯·康楼、英格尔斯冰球馆、哈克尼斯塔（塔门到灯笼层，284 级）、耶鲁碗、肯尼中心
+主要大厅照公开资料布置、其余房间生成的　　皮博迪博物馆、佩恩·惠特尼体育馆、伍尔西音乐厅、联合车站
+其他所有的楼　　室内由程序按轮廓、层数和用途生成，是虚构的示意
 
 
 三、哪些来自真实数据
 
-地面起伏　　　　2023 年航空激光雷达，两米一格
+地面起伏　　　　2023 年航空激光雷达，两米一格。其中五千多格明显的坏点（尖坑、假土包、当时工地上的土堆）按四周的地面改平了
 建筑位置和轮廓　OpenStreetMap，并与纽黑文市公开的 2023 年建筑轮廓对照
 建筑高度和屋顶　同一份激光雷达逐栋计算。哈克尼斯塔等几座高塔在原始点云里被误标成植被，已经逐座找回并修正
-树的位置和高矮　激光雷达识别
-街道、步道、台阶、路灯、长椅、站牌、店名　OpenStreetMap
+树的位置和高矮　激光雷达识别。压到车道、水面、墙、灯柱或墓碑的挪开了，多数挪了不到一米；实在没有地方放的几十棵没有种
+街道、步道、台阶、路灯、长椅、站牌、店名　OpenStreetMap。互相压着的少数几百件同样挪开了一点
 路面和草地的边界　康涅狄格州不透水面数据
 太阳的位置　　　按纽黑文的经纬度和 10 月 25 日计算
 楼宇代码　　　　耶鲁大学公开的楼宇代码表
+门牌、楼的用途　纽黑文市公开的地址点和地块用途分类（只取门牌、用途、建成年份和户数档位，不含业主或住户信息）
 
 
 四、哪些是近似
@@ -34,8 +40,24 @@
 窗、门、线脚和石材颜色：按每栋楼的年代与风格由程序生成，参照公开照片调整，不是测绘。重点建筑单独做过，其余建筑只保证体量和大致风格。
 十四所住宿学院：门楼、连廊、塔楼、庭院和陈设都对照公开照片逐院做过，数量、位置和尺寸仍是近似。伯克利学院南北两半之间的地下通道没有做。
 目录里没有中文介绍的楼：名称直接取自 OpenStreetMap，外观按体量与通用样式生成。
-医学院北缘的空权车库：现实中 York 街从它下面穿过，这里只做成实心体块，带路会绕开。
-室内：按公开照片、公开平面介绍和激光雷达量到的屋面高度重建，尺寸是估计值，家具陈设是示意。
+医学院的空权车库、高街和约克街上的过街楼：按雷达量到的高度让出了街道，桥洞的宽窄是近似。
+跨铁路和跨河的街道桥：主校区的教堂街、礼拜堂街、法院街、格兰德大道、橄榄街，体育区的礼拜堂街和德比大道，一共七座。桥面顺着两头的街道接过去，护栏、梁和桥墩的样子是示意。水街跨铁路的一段、埃奇伍德大道过河的一段在铺装数据之外，没有做桥。高速公路的高架桥没有画。
+克莱恩塔的室内：
+　　有公开资料的：层数、各层归哪个系、教务处登记的教室号和座位数、大楼梯连通三层、每个系三层之间有开敞楼梯、前厅的大小和夹层、咖啡吧、马什讲堂和图书馆同在下沉层、13 层和 14 层原是机械层。
+　　推算的：各层标高（激光雷达量到的屋顶和地面，加上照片数窗）。
+　　示意的：核心筒与楼梯的确切位置、房间怎么隔、家具怎么摆、3 层的用途、讲堂座位数、图书馆里的布置、电梯台数。公开渠道没有平面图，也没有去找门禁和安保信息。
+　　塔南边的下沉庭院和西边步道，公开的航片上还是施工状态，按周边现状补画。
+克伦楼、耶鲁科学楼：外墙参照公开照片重做，门窗数量和位置是近似。
+管理学院的室内：
+　　有公开资料的：楼层数、庭院、十六间圆形教室的编号和名称、大讲堂和餐厅、图书馆的位置与座位数、一层二层四层的大致排布。
+　　示意的：三层和五层没有公开平面；教室座位怎么排、家具、楼梯的确切位置。
+巴斯图书馆：两层都在地下，没有做。斯特林图书馆门前广场上的两口采光天井和旁边的石亭，位置来自激光雷达和建筑轮廓；石亭里的样子、天井的墙和窗是推想的。
+耶鲁碗：长宽、下挖深度、三十条隧道、看台级数参照公开的历史资料与激光雷达；看台底下的房间、肯尼中心的隔间是示意。
+皮博迪博物馆：恐龙厅的大小、主要骨架的位置和姿势参照公开报道；《爬行动物时代》壁画只留了抽象色带，没有临摹。
+佩恩·惠特尼体育馆：有哪些大厅、哪间在哪一侧、谁压在谁上面，照公开介绍排（篮球馆和壁球中心一侧，比赛泳池和健身中心一侧，后排从下往上是划艇池、练习泳池、球场，塔楼里有击剑、体操和奖杯厅）；厅的长宽由激光雷达量到的屋面定，看台级数、座位数、器材和塔楼每层的分法是示意。东端隔着门洞的那栋小楼需要另开一个大门，没有做进去。
+联合车站：候车厅的高度、长椅、大窗和顶上的客车模型参照公开资料；去站台的地下通道没有做。
+伍尔西音乐厅：舞台、两层楼座和管风琴的样子参照公开照片，座位数是近似。
+其他单独做过的室内：按公开照片、公开平面介绍和激光雷达量到的屋面高度重建，尺寸是估计值，家具陈设是示意。
 树种和秋色、停放的车、店铺门面的样子：推测。
 店名来自 OpenStreetMap，可能已经换了。
 部分室外雕塑的朝向和准确位置：近似。
@@ -43,15 +65,19 @@
 
 五、哪些是虚构
 
+除上面点名的几处，所有楼的室内：房间怎么隔、摆什么、门开在哪一面、有没有电梯，都由程序按楼形安排，和真实格局、真实住户、真实店家无关。林肯街 31 号等住宅也是这样。
+临街的门都不上锁，是为玩法安排的。现实中住宅、实验室、医院和大多数校舍都不对外开放。大楼里每层只布置二十几到三十几间，其余的房间锁着。
+有些楼的轮廓伸出去一翼、主楼梯够不着，程序在那里另加了一座小楼梯，现实里不一定有。
 行人、车流、接驳车的线路和站点安排。
-哈克尼斯塔可以随时自己登顶，塔顶的八口练习钟和方位牌也是为玩法加的。现实中塔顶的钟琴由学生钟琴手演奏，参观要跟导览。
+哈克尼斯塔可以随时自己登顶；塔里楼梯怎么转、各层摆什么是示意，塔顶的八口练习钟和方位牌也是为玩法加的。现实中塔顶的钟琴由学生钟琴手演奏，参观要跟导览。
 住宿学院的门洞全部敞开，院子随便走。现实中学院要刷卡，不对公众开放。
 学院门口的盾形牌、旗帜、颜色和指示牌是自绘的辨识标记，不是官方院徽或标准色。
 庭院里的槌球、飞盘、吊床等摆放位置是为玩法安排的。
 美术馆里的画和器物、图书馆展柜里的书页、壁画、纪念墙上的刻痕，都是自绘的示意图形，不是真实藏品，也没有真实姓名。
-广场和庭院里的现代雕塑只做了抽象占位，没有复制原作；人物铜像用通用人体模型摆成类似姿势，不是肖像。
+广场和庭院里的现代雕塑只做了抽象占位，没有复制原作（克莱恩塔门前草坡上的那件，现实中是罗伊·利希滕斯坦的《现代头像》，这里只摆了一件自己设计的不锈钢构件，高度相近）；人物铜像用通用人体模型摆成类似姿势，不是肖像。
 公墓里的墓碑是示意，没有真实姓名。
-没有收录教室位置。输入“LC 101”这样的编号，只会识别到楼，不会带到某一间教室。
+克莱恩塔全部楼层敞开、随便走，是为玩法安排的。现实中有的楼层要刷卡，14 层要预约。
+克莱恩塔和管理学院以外没有收录教室位置。输入“LC 101”这样的编号，只会识别到楼，不会带到某一间教室。
 
 
 六、来源和许可
@@ -59,7 +85,7 @@
 地图数据　　© OpenStreetMap 贡献者，ODbL 1.0　https://www.openstreetmap.org/copyright
 激光雷达　　2023 Connecticut statewide lidar，State of Connecticut / CT GIS Office，经 NOAA 发布，公开数据　https://coast.noaa.gov/dataviewer/
 不透水面、正射影像　State of Connecticut / CT GIS Office，公开数据　https://geodata.ct.gov/
-建筑轮廓对照　City of New Haven GIS　https://gis.newhavenct.gov/
+建筑轮廓、门牌、用途分类　City of New Haven GIS　https://gis.newhavenct.gov/
 远处地形　　USGS 3DEP、NASA SRTM，公有领域，经 Tilezen Terrain Tiles 切片　https://registry.opendata.aws/terrain-tiles/
 人物　　　　Microsoft Rocketbox Avatar Library，MIT　https://github.com/microsoft/Microsoft-Rocketbox
 材质　　　　Poly Haven，CC0　https://polyhaven.com/license
@@ -69,7 +95,61 @@
 外观参考：维基共享资源和耶鲁大学公开网页上的照片，只用来对照，没有放进作品。
 玩法方向参考了 EVAN 的宾大校园作品，没有使用它的源码、模型、素材或界面。
 
-文字介绍的主要核对来源：
+克莱恩塔、图书馆、讲堂和周边景观的核对来源：
+https://capitalprojects.yale.edu/project/kline-tower-renovation
+https://news.yale.edu/2023/09/29/reimagined-kline-tower-promotes-connections-collaboration
+https://news.yale.edu/2019/11/20/kline-renovation-will-mark-re-envisioning-how-we-work-science-hill
+https://conferencesandevents.yale.edu/managed-venues/kline-14
+https://registrar.yale.edu/taxonomy/term/229
+https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2025/11/yales-science-hill-renovation-balances-preservation-with-new-builds
+https://www.acppubs.com/NEC/article/C1B0D64F-stantec-designed-kline-tower-at-yale-university-enhances-learning-achieves-emission-reduction-goals
+https://marx.library.yale.edu/news/kline-tower-renovation-update
+https://marx.library.yale.edu/directions
+https://www.apicellabunton.com/project/marx-library-yale-university
+https://www.reedhilderbrand.com/works/yale_science_building_plaza
+https://visitorcenter.yale.edu/tours/public-art-yale
+https://en.wikipedia.org/wiki/Kline_Biology_Tower
+
+管理学院：
+https://som.yale.edu/about/plan-a-visit/about-the-building
+https://som.yale.edu/edward-p-evans-hall-libraries-and-study-spaces
+https://som.yale.edu/story/2024/building-enduring-spaces-teaching
+https://en.wikipedia.org/wiki/Edward_P._Evans_Hall
+https://www.archdaily.com/466411
+
+耶鲁碗、肯尼中心和体育场地：
+https://npgallery.nps.gov/GetAsset/82183ddc-f5ab-4cf4-9a17-2d6a2072b606
+https://yalebulldogs.com/facilities/yale-bowl-class-of-1954-field/22
+https://yalebulldogs.com/facilities/kenney-center-jensen-plaza/23
+https://en.wikipedia.org/wiki/Yale_Bowl
+https://www.thecrimson.com/article/1927/11/19/yale-field-scene-of-wide-construction/
+
+皮博迪博物馆：
+https://news.yale.edu/2024/03/26/inspiring-wonder-again-peabody-museum-reopens
+https://news.yale.edu/2024/03/11/revitalized-yale-peabody-museum-reopen-march-26
+https://forhumanity.yale.edu/news/burke-hall-shines-centerpiece-reopened-peabody
+
+佩恩·惠特尼体育馆：
+https://en.wikipedia.org/wiki/Payne_Whitney_Gymnasium
+https://www.yalealumnimagazine.com/articles/4640-payne-whitney-gym
+https://campusrecmag.com/tour-the-payne-whitney-gymansium-at-yale-university/
+https://www.thecrimson.com/article/1955/11/19/sixteen-floors-of-athletics-pwhile-most/
+
+伍尔西音乐厅：
+https://en.wikipedia.org/wiki/Woolsey_Hall
+https://ism.yale.edu/about/organs-at-yale/newberry-organ-woolsey-hall
+
+巴斯图书馆：
+https://en.wikipedia.org/wiki/Bass_Library
+https://www.yalealumnimagazine.com/articles/1962-i-this-i-is-ccl
+
+联合车站、骑士会大楼、高街过街桥：
+https://npgallery.nps.gov/NRHP/GetAsset/NRHP/75001941_text
+https://www.greatamericanstations.com/stations/NHV
+https://en.wikipedia.org/wiki/Knights_of_Columbus_Building_(New_Haven,_Connecticut)
+https://artgallery.yale.edu/about/architecture
+
+其他文字介绍的主要核对来源：
 https://catalog.yale.edu/ycps/building-abbreviations/
 https://en.wikipedia.org/wiki/Harkness_Tower
 https://en.wikipedia.org/wiki/Yale_Memorial_Carillon
@@ -86,7 +166,7 @@ https://sah-archipedia.org/node/83402
 
 七、再次分发时
 
-可以把“榆城漫步.html”连同这两份说明一起转给别人。请保留署名和许可说明；其中由 OpenStreetMap 派生的数据，别人也可以按 ODbL 继续使用。许可全文同时写在 HTML 文件开头，以及作品里的“出处与许可”页。
+可以把“榆城漫步.html”连同这两份说明一起转给别人；放到网上时，也可以用随附的分块网页版（web 文件夹），内容完全一样。请保留署名和许可说明；其中由 OpenStreetMap 派生的数据，别人也可以按 ODbL 继续使用。许可全文同时写在 HTML 文件开头，以及作品里的“出处与许可”页。
 
 
 ————————————————————————
@@ -168,7 +248,7 @@ THIS SOFTWARE.
 Contains information from OpenStreetMap, which is made available here under the Open Database License (ODbL).
 许可说明：https://www.openstreetmap.org/copyright
 许可全文：https://opendatacommons.org/licenses/odbl/1-0/
-本作从中取用建筑轮廓与名称、道路、步道、台阶、树木、路灯、长椅、站牌、店铺等，并与激光雷达等数据合并加工。由此派生的数据库同样依 ODbL 1.0 提供：它就是本页面内嵌的 world.bin.gz，处理脚本随工程源码保存。再次分发时请保留以上署名与许可说明。
+本作从中取用建筑轮廓与名称、道路、步道、台阶、树木、路灯、长椅、站牌、店铺等，并与激光雷达等数据合并加工。由此派生的数据库同样依 ODbL 1.0 提供：它就是本页面内嵌的三包地图数据（主校区 world、体育区 bowl、西校区 west；网页分块版里是同样内容的分块文件），处理脚本随工程源码保存。再次分发时请保留以上署名与许可说明。
 
 
 四、Poly Haven 材质（CC0 1.0，公有领域贡献）
@@ -181,8 +261,6 @@ https://creativecommons.org/publicdomain/zero/1.0/
 五、政府公开数据
 · 2023 Connecticut statewide lidar，State of Connecticut / CT GIS Office，经 NOAA Office for Coastal Management 发布，公开数据
 · Connecticut Impervious Surface 2023、2023 正射影像，State of Connecticut / CT GIS Office，公开数据
-· Building_Footprints_2023，City of New Haven GIS，仅用于核对轮廓
+· City of New Haven GIS：Building_Footprints_2023（核对轮廓），New_Haven_Addresses、New_Haven_Parcels（只取门牌、土地用途分类、建成年份和户数档位，用来决定一栋楼像住宅、店铺还是办公楼；没有取用、也不包含业主或住户信息），公开数据
 · 远处地形：USGS 3DEP 与 NASA SRTM，公有领域，经 Tilezen / Mapzen Terrain Tiles 切片
 以上机构不为本作背书，也不对加工后的结果负责。
-
-2.2 变更说明：上述 v2 范围外另有三处可探索的示意室内。Kline Tower 高层和商学院中庭为游戏想象，非建筑测绘；31 Lincoln Street 书房完全虚构，不展示真实住宅布局或人员。地址校对 City of New Haven GIS 地址图层。

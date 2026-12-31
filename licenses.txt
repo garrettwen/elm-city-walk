@@ -1,0 +1,92 @@
+一、three.js 0.188（渲染库，MIT 许可）
+https://threejs.org
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+二、Microsoft Rocketbox Avatar Library（人物模型、贴图与部分动作，MIT 许可）
+https://github.com/microsoft/Microsoft-Rocketbox
+本作对模型做了减面、重新打包与动作采样。
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+附、earcut（多边形三角化，随 three.js 一同分发，版本 3.0.2）
+https://github.com/mapbox/earcut
+ISC License
+Copyright (c) 2024, Mapbox
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+
+三、OpenStreetMap 地图数据（ODbL 1.0）
+© OpenStreetMap contributors
+Contains information from OpenStreetMap, which is made available here under the Open Database License (ODbL).
+许可说明：https://www.openstreetmap.org/copyright
+许可全文：https://opendatacommons.org/licenses/odbl/1-0/
+本作从中取用建筑轮廓与名称、道路、步道、台阶、树木、路灯、长椅、站牌、店铺等，并与激光雷达等数据合并加工。由此派生的数据库同样依 ODbL 1.0 提供：它就是本页面内嵌的三包地图数据（主校区 world、体育区 bowl、西校区 west；网页分块版里是同样内容的分块文件），处理脚本随工程源码保存。再次分发时请保留以上署名与许可说明。
+
+
+四、Poly Haven 材质（CC0 1.0，公有领域贡献）
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+用到的材质：asphalt_04, bark_willow_02, cliff_side, concrete_floor_worn_001, concrete_wall_008, gravel_floor, grey_plaster_02, hacked_concrete, herringbone_parquet, leafy_grass, leaves_forest_ground, oak_veneer_01, oak_wood_planks, rock_embedded_concrete_wall, rock_face_03, rough_concrete, sandstone_cracks, white_plaster_02, white_stucco_02, winter_leaves, worn_rock_natural_01
+均已缩小、调色并重新编码。
+
+
+五、政府公开数据
+· 2023 Connecticut statewide lidar，State of Connecticut / CT GIS Office，经 NOAA Office for Coastal Management 发布，公开数据
+· Connecticut Impervious Surface 2023、2023 正射影像，State of Connecticut / CT GIS Office，公开数据
+· City of New Haven GIS：Building_Footprints_2023（核对轮廓），New_Haven_Addresses、New_Haven_Parcels（只取门牌、土地用途分类、建成年份和户数档位，用来决定一栋楼像住宅、店铺还是办公楼；没有取用、也不包含业主或住户信息），公开数据
+· 远处地形：USGS 3DEP 与 NASA SRTM，公有领域，经 Tilezen / Mapzen Terrain Tiles 切片
+以上机构不为本作背书，也不对加工后的结果负责。
